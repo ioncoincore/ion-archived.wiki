@@ -12,4 +12,6 @@ Welcome to the Ion Wiki
 - [Multisend](https://github.com/cevap/ion/wiki/Multisend)
 - [Raw Transactions](https://github.com/cevap/ion/wiki/Raw-Transactions)
 - [Running Ion](https://github.com/cevap/ion/wiki/Running-Ion)
+- [Gitian Building](https://github.com/cevap/ion/wiki/gitian-building)
 
+  - [Gitian Building on Google Console](https://github.com/cevap/ion/wiki/gitian-How-to-Google-Console)

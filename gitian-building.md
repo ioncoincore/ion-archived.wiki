@@ -30,7 +30,8 @@ Table of Contents
 Additional guides
 -----------------
 
-- [Full setup and prepare on Google console instance/s (VPS)](How-to-Google-Console-Gitian.md)
+- [Full setup and prepare on Google console instance/s (VPS)](gitian-How-to-Google-Console.md)
+- [Gitian on VMWare](gitian-building/gitian-building-create-vm-debian-vmware.md)
 
 Preparing the Gitian builder host
 ---------------------------------

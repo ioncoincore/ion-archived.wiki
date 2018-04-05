@@ -1,4 +1,4 @@
-![](assets/Gitian-Documentation/Google-Developers-rectangle.png)
+![](figs/gitian-google-coonsole/Google-Developers-rectangle.png)
 
 # Introduction
 Many would ask what makes google console services good for hosting your gitian deterministic process? I like it mainly because it offers you variety of services which you can connect and the price can be adapted to your requirements.
@@ -10,13 +10,13 @@ I hope this guide will help private customers as well as some developers to test
 1. Create Gitian instance
 
    Here you can look up how to create instance for gitian build:   
-     - [How to create Gitian Debian 8 Instance template](Gitian-Documentation/How-to-Google-Console-Create_instance_template.md) 
+     - [How to create Gitian Debian 8 Instance template](gitian-building-setup-gitian-debian-Google-Console-Create-instance-template.md) 
 
-     - [How to create VM from template](Gitian-Documentation/How-to-Google-Console-Create_instance_template.md) 
+     - [How to create VM from template](gitian-building-setup-gitian-debian-Google-Console-Create-instance-template.md) 
 
-     - [~~How to create VM without template~~](Gitian-Documentation/How-to-Google-Console-Create_instance_template.md)
+     - [~~How to create VM without template~~](gitian-building-setup-gitian-debian-Google-Console-Create_VM_from_template.md)
         
-        _Guide for building without template is obsolete, but we will write one as if you do not run 3 VM's but only one, you probably will never need a template. It is the same as to [create template](How-to-Google-Console-Create_instance_template.md), you can look up here and follow same steps for VM's creation_
+        _Guide for building without template is obsolete, but we will write one as if you do not run 3 VM's but only one, you probably will never need a template. It is the same as to [create template](gitian-building-setup-gitian-debian-Google-Console-Create-instance-template.md), you can look up here and follow same steps for VM's creation_
 
 1. [Prepare Google Console VM for gitian building](https://github.com/cevap/docs/blob/master/gitian-building/gitian-building-setup-gitian-debian.md)
 
