@@ -14,4 +14,4 @@ Welcome to the Ion Wiki
 - [Running Ion](https://github.com/cevap/ion/wiki/Running-Ion)
 - [Gitian Building](https://github.com/cevap/ion/wiki/gitian-building)
 
-  - [Gitian Building on Google Console](https://github.com/cevap/ion/wiki/gitian-How-to-Google-Console)
+  - [Gitian Building on Google Console](https://github.com/cevap/ion/wiki/gitian-building-setup-gitian-debian-Google-Console)
